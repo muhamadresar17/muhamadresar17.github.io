@@ -1,0 +1,100 @@
+body {
+  background-color: #eaf7ff;
+  font-family: 'Poppins', sans-serif;
+  color: #004c70;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #0099cc, #006994);
+  color: white;
+  padding: 10px 30px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 50px;
+  border-radius: 50%;
+}
+
+.nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #a3e7ff;
+}
+.contact-section {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 30px auto;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #a3d8f4;
+}
+
+.btn-submit {
+  background: #0077b6;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn-submit:hover {
+  background: #0099cc;
+}
+
+#ulasan-list {
+  margin-top: 20px;
+}
+.review-item {
+  background: #f0fbff;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  border-left: 4px solid #00aaff;
+}
+.email {
+  color: #0077b6;
+  font-size: 0.9rem;
+  margin-left: 5px;
+}
+
+.hapus-btn {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  float: right;
+  transition: 0.3s;
+}
+.hapus-btn:hover {
+  background: #e63946;
+}
+
